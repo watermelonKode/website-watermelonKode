@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy | VocabKit</title>
-  <meta name="description" content="How VocabKit and watermelonKode collect, use, and protect your information." />
+  <meta name="description" content="How VocabKit collects, uses and protects your information, and the choices you have." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://watermelonkode.com/vocabkit/privacy-policy/" />
   <link rel="icon" href="../../assets/watermelonkode-favicon.png?v=3" sizes="any">
@@ -66,6 +66,11 @@
     li b, p b, strong { color: var(--text); }
     hr { margin: 40px 0; border: none; border-top: 1px solid var(--border); }
 
+    :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; border-radius: 4px; }
+    footer { border-top: 1px solid var(--border-soft); padding: 28px 0 40px; }
+    .foot-inner { max-width: 1080px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 0.8125rem; }
+    .foot-inner a { color: var(--text-dim); text-decoration: none; font-weight: 600; }
+    .foot-inner a:hover { color: var(--text); }
     .callout {
       margin-top: 44px;
       padding: 20px 22px;
@@ -85,122 +90,101 @@
         <img src="../../assets/watermelonkode-logo.png" alt="" aria-hidden="true" />
         watermelonKode
       </a>
-      <a href="/#vocabkit" class="back-link">&larr; Back to VocabKit</a>
+      <a href="../" class="back-link">&larr; Back to VocabKit</a>
     </div>
   </nav>
 
   <main class="page">
     <div class="kicker">VocabKit</div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: July 2026</p>
+    <p class="updated">Effective date: December 13, 2026</p>
 
-    <p>This Privacy Policy describes how watermelonKode ("we," "us," or "our") collects, uses, and shares information across the VocabKit waitlist (vocabkit.ca and watermelonkode.com) and the VocabKit mobile application (the "App"), available on Android and iOS.</p>
-    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:vocabkit@watermelonkode.com">vocabkit@watermelonkode.com</a>.</p>
+    <p>This Privacy Policy explains how watermelonKode ("we", "us") handles information in the VocabKit mobile app (the "App") and on the VocabKit pages of our website. VocabKit is a general-audience vocabulary learning app. If you have questions, contact us at <a href="mailto:vocabkit@watermelonkode.com">vocabkit@watermelonkode.com</a>.</p>
 
-    <hr />
-
-    <h2>If you're joining our waitlist</h2>
-    <p>Before the App launches, this site collects a small amount of information to run the waitlist:</p>
+    <h2>1. Information we collect</h2>
     <ul>
-      <li><b>Your email address</b>, submitted through our waitlist form, which is processed by LaunchList, a third-party waitlist service.</li>
-      <li><b>Basic, aggregated website analytics</b> (such as page views and country-level location), collected through Cloudflare Web Analytics. This does not use cookies and does not identify you individually.</li>
+      <li><b>Account information.</b> When you open the App, it signs you in as a guest using Firebase Anonymous Authentication. This creates a random user ID that we link to your data in the App. A guest account is not fully anonymous: the ID is tied to your learning data, credits and purchases, and the services we use may also process device information. You can optionally create an account with an email address and password; if you do, we also store that email address and the profile details you add (such as a name or avatar). Your guest data is kept when you create an account.</li>
+      <li><b>Learning and app data.</b> Your learning progress, bookmarks and settings, the vocabulary packages you have unlocked, and your credit balance and credit history (including credits earned from rewarded ads).</li>
+      <li><b>Purchase information.</b> If you subscribe, Apple processes your payment. We and RevenueCat receive your subscription status and purchase details, but not your payment card number.</li>
+      <li><b>Advertising information.</b> If you choose to watch a rewarded ad, Google and its advertising partners process ad-related information as described in section 4.</li>
+      <li><b>Analytics, only if you allow it.</b> See section 5.</li>
+      <li><b>Diagnostics and device information.</b> Crash reports and technical information such as device type, operating system and app version, language, and IP address, which are processed when the App connects to our services.</li>
+      <li><b>Messages you send us.</b> If you email us, we receive your email address and what you write.</li>
     </ul>
-    <p>We use your email only to notify you when VocabKit launches and to occasionally share short pre-launch updates. We do not sell your email address or share it with advertisers. You can unsubscribe at any time using the link in any email we send, or by emailing us at the address above.</p>
-    <p>We rely on <a href="https://getlaunchlist.com/privacy" target="_blank" rel="noopener">LaunchList</a> and <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a> to run the waitlist; see their respective privacy policies for how they handle data on our behalf.</p>
+    <p>The App does not ask for your age or date of birth, and does not access your contacts, photos or location.</p>
 
-    <hr />
-
-    <h2>1. Information We Collect (App)</h2>
-    <p>VocabKit is designed to work without requiring you to create an account or provide personal information such as your name or email address. Instead, the App uses <b>anonymous authentication</b> to identify your device.</p>
-
-    <h3>1.1 Information Collected Automatically</h3>
+    <h2>2. How we use information</h2>
     <ul>
-      <li><b>Anonymous user identifier:</b> A randomly generated ID (via Firebase Anonymous Authentication) used to associate your learning progress and credit balance with your device installation. This identifier is not linked to your name, email, or any other directly identifying information.</li>
-      <li><b>Vocabulary learning data:</b> Your practice history, word packages accessed, spaced-repetition scheduling data (e.g., which words you've learned, review intervals, and performance), and in-app credit balance.</li>
-      <li><b>Diagnostic and usage data:</b> Basic app usage and crash/performance data collected through Firebase (e.g., Firebase Crashlytics or Analytics, if enabled), used to diagnose bugs and improve app stability.</li>
-      <li><b>Device and technical information:</b> Device type, operating system version, and app version, used for compatibility and troubleshooting purposes.</li>
+      <li>To provide the App: sign-in, saving your progress, credits and unlocked packages, and subscriptions.</li>
+      <li>To verify rewarded ads and give you the credits you earned.</li>
+      <li>To keep the App secure, prevent abuse and fix crashes.</li>
+      <li>With your permission, to understand how the App is used and improve it.</li>
+      <li>To send notifications you have allowed, and to respond to your messages.</li>
+      <li>To meet legal obligations.</li>
     </ul>
+    <p>We do not sell your personal information in exchange for money.</p>
 
-    <h3>1.2 Information We Do Not Collect</h3>
-    <p>We do not require or knowingly collect your name, email address, phone number, or physical address. We do not access your contacts, photos, or files stored on your device.</p>
-
-    <h2>2. How We Use Information</h2>
-    <p>We use the information described above to:</p>
+    <h2>3. Services we use</h2>
+    <p>We use service providers that process information on our behalf or under their own terms. Their own privacy policies apply to their processing.</p>
     <ul>
-      <li>Provide and maintain the App's core functionality (vocabulary practice, spaced-repetition scheduling, and progress tracking)</li>
-      <li>Manage your in-app credit balance and unlock vocabulary content packages</li>
-      <li>Diagnose technical issues and improve app performance and stability</li>
-      <li>Provide AI-generated vocabulary content and features (see Section 3)</li>
-      <li>Communicate important updates about the App, where applicable</li>
+      <li><b>Google Firebase</b>: authentication, our database, server functions, app configuration, security checks (App Check), crash reporting (Crashlytics), notifications (Cloud Messaging) and, if you allow it, analytics.</li>
+      <li><b>Google AdMob and Google's User Messaging Platform (UMP)</b>: rewarded ads and privacy choices.</li>
+      <li><b>RevenueCat</b>: subscription and purchase management. It uses your VocabKit user ID to recognize your subscription.</li>
+      <li><b>Apple</b>: the App Store, in-app purchases and, on iOS, app tracking permission.</li>
     </ul>
-    <p>We do not sell your information to third parties.</p>
+    <p>Where we share information, it is to provide these services, to secure the App, or where required by law.</p>
 
-    <h2>3. Third-Party Services</h2>
-    <p>VocabKit relies on the following third-party services to operate. Each service may process limited data as described below, subject to its own privacy policy.</p>
+    <h2>4. Advertising and tracking choices</h2>
+    <p>VocabKit does not show ads before, during or after normal study or practice. You may choose to watch a rewarded ad to earn credits. Ads are provided by Google AdMob, and we request ads suitable for a general audience. To credit you, our servers verify with Google that you completed the ad, using your VocabKit user ID.</p>
+    <p>Google's User Messaging Platform may ask for your privacy choices where required, for example in the European Economic Area, the United Kingdom and some U.S. states. You can review or change them in the App under <b>Profile</b> when the option is shown. Depending on your choices and where you live, advertising partners may use identifiers, device and app information, and ad interaction data to show and measure ads, including personalized ads.</p>
+    <p>On iOS, you may also be asked for permission to track your activity across other companies' apps and websites. If you allow it, Google may use your device's advertising identifier for advertising purposes. If you decline, you can still watch rewarded ads and earn the same credits. VocabKit's own code does not read your advertising identifier. You can change this permission at any time in your iOS settings. Your choice does not confirm your age and does not replace your other privacy choices.</p>
+    <p>You can report an inappropriate ad in the App under <b>Profile</b> then <b>Settings</b>.</p>
 
-    <h3>3.1 Firebase (Google)</h3>
-    <p>We use Google Firebase for:</p>
-    <ul>
-      <li><b>Authentication</b> (anonymous sign-in)</li>
-      <li><b>Cloud Firestore</b> and <b>Cloud Storage</b> (storing your learning progress, credit balance, and vocabulary package content)</li>
-      <li><b>Cloud Functions</b> (processing credit transactions and other server-side logic)</li>
-      <li><b>App Check</b> (verifying that requests to our backend come from a genuine, unmodified copy of the App, to prevent abuse)</li>
-      <li><b>Remote Config</b> (delivering configuration values to the App)</li>
-    </ul>
-    <p>Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></p>
+    <h2>5. Analytics and diagnostics</h2>
+    <p><b>Analytics is optional and off until you allow it</b> in the prompt the App shows, or in the App's privacy settings. If you decline or do not answer, the App does not send usage data to Analytics, and every feature works the same. If you allow it, we use Google Analytics for Firebase to measure how the App is used, for example which screens are opened, how features, packages and search are used (including how many results a search returns), practice activity, rewarded ad and subscription events, plus basic app and device information and an approximate location derived from your IP address. This data is tied to a pseudonymous app-instance identifier, not your name or email address, and we do not send the text you type into search or your learning content to Analytics.</p>
+    <p>You can withdraw consent at any time in the App's privacy settings. Withdrawing stops future collection; data already sent is not deleted automatically (see section 7).</p>
+    <p><b>Crash and security data.</b> We also use Firebase Crashlytics and Firebase App Check to find crashes and protect our services. These help keep the App working and are not controlled by the Analytics choice.</p>
 
-    <h3>3.2 Google Gemini (via Firebase AI Logic / Vertex AI)</h3>
-    <p>Some vocabulary content and AI-assisted features are generated using Google's Gemini AI models. Requests sent to generate this content may include the vocabulary word or context needed to generate a definition, example, or related content. These requests are processed by Google's AI infrastructure and are not linked to your personal identity.</p>
+    <h2>6. Subscriptions and notifications</h2>
+    <p>VocabKit Premium is an optional subscription sold through the Apple App Store. Subscriptions renew automatically until you cancel them in your Apple ID subscription settings. Deleting your VocabKit account does not cancel a subscription.</p>
+    <p>If you allow notifications, the App can schedule practice reminders on your device, and we may send announcements through Firebase Cloud Messaging. You can turn notifications off in your device settings.</p>
 
-    <h3>3.3 On-Device AI Processing</h3>
-    <p>Certain AI features may run entirely on your device using an on-device model (via the Cactus SDK). When these features are used, no data is sent to any server — all processing happens locally on your device.</p>
+    <h2>7. Retention, security and deletion</h2>
+    <p>We keep your account data for as long as your account exists, unless we need to keep some of it longer for security, fraud prevention or legal reasons. We do not publish a fixed retention schedule.</p>
+    <p><b>Deleting your account.</b> You can delete your account in the App for both guest and registered accounts: <b>Profile</b>, then <b>Delete Account</b>. This deletes the data we store for your account (profile, credits and credit history, subscription record, unlocked packages, progress and related records), your RevenueCat customer record, and your sign-in account. We keep a minimal deletion marker tied to your account ID so that late requests cannot recreate it, and short-lived delivery records from our subscription service. Information held by Apple, Google and other providers under their own policies, copies in their backups or logs, and Analytics data already sent are not deleted automatically. If you cannot use the App, see <a href="../delete-account/">how to request help</a>.</p>
+    <p><b>Security.</b> Data is sent over encrypted connections, and changes to credits, subscriptions and package access are made only on our servers. No system is completely secure.</p>
 
-    <h3>3.4 Translation Services</h3>
-    <p>Word translations may be provided using platform-native translation services (Google ML Kit Translation on Android, or Apple's Translation framework on iOS 18+), which may process text locally on your device or through the platform provider's own infrastructure, subject to Google's or Apple's respective privacy policies.</p>
+    <h2>8. Children's privacy</h2>
+    <p>VocabKit is a general-audience learning app. It is not directed to children, and we do not ask for your age. We do not use the App to knowingly collect personal information from children in a way that requires parental consent under applicable law. If you believe a child has provided personal information to us, contact us at <a href="mailto:vocabkit@watermelonkode.com">vocabkit@watermelonkode.com</a> and we will take appropriate steps, including deleting it.</p>
 
-    <h3>3.5 Advertising (AdMob) — Planned Feature</h3>
-    <p>In future versions, VocabKit may display advertisements and offer rewarded ads (where you can earn in-app credits by watching an ad) through Google AdMob. AdMob may collect an advertising identifier and other data to serve and measure ads. When this feature is introduced, this Privacy Policy and the App's in-app consent flow will be updated accordingly, and you will be able to manage ad personalization through your device settings.</p>
-    <p>Learn more: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob Privacy & Security</a></p>
+    <h2>9. Your rights and choices</h2>
+    <p>Depending on where you live, you may have the right to access, correct, delete or receive a copy of your information, to object to or restrict certain processing, to withdraw consent, and to complain to your data protection authority. You can delete your account and manage Analytics, advertising and notification choices in the App, or contact us to make a request. We may need to verify your identity first, and we may keep information where the law allows or requires it.</p>
 
-    <h3>3.6 Subscriptions and Purchases (RevenueCat) — Planned Feature</h3>
-    <p>In future versions, VocabKit may offer subscriptions or one-time purchases managed through RevenueCat, which processes purchase and subscription data on our behalf via the Apple App Store and Google Play billing systems. RevenueCat does not receive your name, email, or payment card details — this is handled directly by Apple/Google.</p>
-    <p>Learn more: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy Policy</a></p>
+    <h2>10. International processing</h2>
+    <p>Our providers, including Google, RevenueCat and Apple, may process information in the United States and other countries, which may have different data protection laws than your country.</p>
 
-    <h2>4. Data Storage and Security</h2>
-    <p>Your data is stored on Google Firebase servers. We use industry-standard security practices, including:</p>
-    <ul>
-      <li>Server-side validation of all data-modifying operations (credit transactions, progress updates) through Cloud Functions — the App itself cannot directly write to our database</li>
-      <li>Firebase App Check to help ensure that only genuine copies of the App can access our backend services</li>
-      <li>Data transmitted between the App and our servers is encrypted in transit (HTTPS/TLS)</li>
-    </ul>
-    <p>While we take reasonable steps to protect your information, no method of electronic storage or transmission is 100% secure, and we cannot guarantee absolute security.</p>
+    <h2>11. Artificial intelligence</h2>
+    <p>AI-powered features are turned off in this version of the App. If we turn them on in the future, we will update this policy first.</p>
 
-    <h2>5. Data Retention and Deletion</h2>
-    <p>We retain your anonymous learning data for as long as you continue using the App. If you uninstall the App or wish to have your data deleted, you may contact us at <a href="mailto:vocabkit@watermelonkode.com">vocabkit@watermelonkode.com</a> with your request, and we will delete the data associated with your anonymous user identifier within a reasonable timeframe, except where retention is required for legal, security, or fraud-prevention purposes.</p>
-    <p>Because VocabKit does not collect personally identifying information, we may ask you to provide your anonymous user ID (available in the App's settings, if applicable) to help us locate and delete your data.</p>
+    <h2>12. Our website and waitlist</h2>
+    <p>If you join the VocabKit waitlist on this website, we collect your email address through LaunchList, a third-party waitlist service, to tell you about VocabKit and occasionally share updates. You can unsubscribe at any time using the link in our emails or by contacting us. We do not sell your email address. We also use Cloudflare Web Analytics to see aggregated page views and country-level location without cookies. See the privacy policies of <a href="https://getlaunchlist.com/privacy" target="_blank" rel="noopener">LaunchList</a> and <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a>.</p>
 
-    <h2>6. Children's Privacy</h2>
-    <p>VocabKit is not directed at children under the age of 13 (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal information from children. If you believe a child has provided us with information, please contact us at <a href="mailto:vocabkit@watermelonkode.com">vocabkit@watermelonkode.com</a> so we can take appropriate action.</p>
+    <h2>13. Changes to this policy</h2>
+    <p>We may update this policy and will post the new version here with a new effective date. Where required, we will ask for your consent again.</p>
 
-    <h2>7. Your Rights</h2>
-    <p>Depending on your location, you may have rights under applicable data protection laws (such as the GDPR in the European Economic Area, or the CCPA in California), including the right to access, correct, or delete your data, and the right to object to certain processing. To exercise these rights, contact us at <a href="mailto:vocabkit@watermelonkode.com">vocabkit@watermelonkode.com</a>.</p>
-
-    <h2>8. International Users</h2>
-    <p>VocabKit is available to users internationally, and your information may be processed and stored on servers located outside of your country of residence, including in the United States, through our use of Google Firebase and Google Cloud infrastructure.</p>
-
-    <h2>9. Changes to This Privacy Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated "Last updated" date. Continued use of the App after any changes constitutes your acceptance of the updated policy.</p>
-
-    <h2>10. Contact Us</h2>
-    <p>If you have questions or concerns about this Privacy Policy or our data practices, please contact us at:</p>
+    <h2>14. Contact us</h2>
     <p><b>watermelonKode</b><br />
     Email: <a href="mailto:vocabkit@watermelonkode.com">vocabkit@watermelonkode.com</a><br />
-    Website: <a href="https://www.vocabkit.ca" target="_blank" rel="noopener">www.vocabkit.ca</a></p>
-
-    <div class="callout">
-      This policy is written in plain language to reflect VocabKit's current and planned data practices as accurately as possible. It is not a substitute for legal advice. We recommend it be reviewed periodically by a qualified privacy lawyer as the App evolves, particularly regarding Canada's PIPEDA and the rules of other regions VocabKit serves.
-    </div>
+    Website: <a href="https://watermelonkode.com/vocabkit/">watermelonkode.com/vocabkit</a></p>
   </main>
+
+  <footer>
+    <nav class="foot-inner" aria-label="VocabKit links">
+      <a href="../">VocabKit</a>
+      <a href="../support/">Support</a>
+      <a href="../delete-account/">Delete Account</a>
+    </nav>
+  </footer>
 
 </body>
 </html>
