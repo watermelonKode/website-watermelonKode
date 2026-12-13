@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Your Account | VocabKit</title>
+  <meta name="description" content="How to delete your VocabKit account in the app, what is deleted, and how to ask for help." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://watermelonkode.com/vocabkit/delete-account/" />
+  <link rel="icon" href="../../assets/watermelonkode-favicon.png?v=3" sizes="any">
+  <meta name="theme-color" content="#000000" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #0F0F0F;
+      --bg-elev: #151515;
+      --border: #262626;
+      --border-soft: #1E1E1E;
+      --text: #F0EDE8;
+      --text-dim: #A6A29D;
+      --text-faint: #6C6964;
+      --red: #FF6060;
+      --red-light: #FF7272;
+      --red-deep: #DA4545;
+      --font: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --maxw: 760px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--red-light); text-decoration: underline; text-underline-offset: 2px; }
+    a:hover { color: var(--red); }
+    :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; border-radius: 4px; }
+
+    .nav {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(15,15,15,0.72);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .nav-inner {
+      max-width: 1080px; margin: 0 auto; padding: 0 24px;
+      height: 68px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.0625rem; text-decoration: none; color: var(--text); }
+    .brand img { width: 24px; height: 24px; border-radius: 7px; }
+    .back-link { font-size: 0.875rem; font-weight: 600; color: var(--text-dim); text-decoration: none; }
+    .back-link:hover { color: var(--text); }
+
+    .page { max-width: var(--maxw); margin: 0 auto; padding: 72px 24px 80px; }
+    .kicker { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-faint); }
+    h1 { margin-top: 14px; font-size: clamp(2rem, 5vw, 2.75rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; }
+    h2 { margin-top: 44px; margin-bottom: 14px; font-size: 1.375rem; font-weight: 700; letter-spacing: -0.01em; }
+    p { margin-top: 12px; color: var(--text-dim); font-size: 0.9375rem; }
+    ul, ol { margin-top: 12px; padding-left: 22px; color: var(--text-dim); font-size: 0.9375rem; }
+    li { margin-top: 8px; }
+    li b, p b, strong { color: var(--text); }
+
+    .lead { font-size: 1.0625rem; }
+    .email-card {
+      margin-top: 28px; padding: 22px 24px;
+      border: 1px solid var(--border); border-radius: 16px; background: var(--bg-elev);
+    }
+    .email-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-faint); }
+    .email-address { margin-top: 6px; font-size: clamp(1.125rem, 4.5vw, 1.5rem); font-weight: 700; color: var(--text); word-break: break-all; user-select: all; -webkit-user-select: all; }
+    .btn-primary {
+      display: inline-flex; align-items: center; margin-top: 16px;
+      font-size: 0.9375rem; font-weight: 700; text-decoration: none;
+      padding: 13px 26px; border-radius: 999px; color: #FFFFFF;
+      background: linear-gradient(135deg, var(--red-deep), var(--red));
+    }
+    .btn-primary:hover { color: #FFFFFF; filter: brightness(1.08); }
+    .callout {
+      margin-top: 32px; padding: 18px 22px;
+      border: 1px solid var(--border); border-radius: 16px; background: var(--bg-elev);
+      font-size: 0.875rem; color: var(--text-dim);
+    }
+    .callout p:first-child { margin-top: 0; }
+
+    footer { border-top: 1px solid var(--border-soft); padding: 28px 0 40px; }
+    .foot-inner { max-width: 1080px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 0.8125rem; color: var(--text-faint); }
+    .foot-inner a { color: var(--text-dim); text-decoration: none; font-weight: 600; }
+    .foot-inner a:hover { color: var(--text); }
+    @media (max-width: 520px) { .page { padding-top: 48px; } }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="brand">
+        <img src="../../assets/watermelonkode-logo.png" alt="" aria-hidden="true" />
+        watermelonKode
+      </a>
+      <a href="../" class="back-link">&larr; Back to VocabKit</a>
+    </div>
+  </nav>
+
+  <main class="page">
+    <div class="kicker">VocabKit</div>
+    <h1>Delete Your VocabKit Account</h1>
+    <p class="lead">You can delete your VocabKit account directly inside the app. This works for both guest accounts and registered accounts.</p>
+
+    <h2>How to delete your account in the app</h2>
+    <ol>
+      <li>Open VocabKit and tap <b>Profile</b> in the bottom bar.</li>
+      <li>Scroll to the bottom of the Profile screen and tap <b>Delete Account</b> (the red link below the logout button).</li>
+      <li>Read the confirmation, <b>Delete account permanently?</b>, and tap <b>Delete permanently</b>.</li>
+    </ol>
+    <p>You need an internet connection. If something goes wrong, the app shows <b>Account not deleted</b> and nothing is removed from your device, so you can try again.</p>
+
+    <h2>What happens when you delete your account</h2>
+    <p>Deleting your account is permanent and cannot be undone. Our servers delete:</p>
+    <ul>
+      <li>The data stored for your account in our database: your profile, credit balance and credit history, subscription record, unlocked vocabulary packages, learning progress and related request records.</li>
+      <li>Your customer record at RevenueCat, the service we use to manage subscriptions.</li>
+      <li>Your sign-in (Firebase Authentication) account.</li>
+    </ul>
+    <p>The app also removes your account data from the device.</p>
+    <p><b>Some records remain.</b> We keep a minimal deletion marker tied to your account ID, so that late or repeated requests cannot recreate the account. Delivery records from our subscription service are kept for a limited time. Information held by Apple (such as your purchase history) and by Google or other service providers is governed by their own policies, and usage analytics you opted in to is tied to a pseudonymous app-instance identifier rather than to your account, so it is not deleted automatically. See our <a href="../privacy-policy/">Privacy Policy</a> for details.</p>
+
+    <div class="callout">
+      <p><b>Deleting your account does not cancel your subscription.</b> If you have an active VocabKit Premium subscription, cancel it separately in your Apple ID subscription settings (on iPhone: Settings, then your name, then Subscriptions). Otherwise Apple may continue to charge you.</p>
+    </div>
+
+    <h2>If you cannot open the app</h2>
+    <p>If you cannot sign in or no longer have the app, you can ask us for help by email. Sending an email does not delete anything by itself: we will first need to verify that the account is yours, and we may ask for information to help with that. Some guest accounts cannot be verified without access to the app.</p>
+    <div class="email-card">
+      <div class="email-label">Account deletion requests</div>
+      <p class="email-address">vocabkit@watermelonkode.com</p>
+      <a class="btn-primary" href="mailto:vocabkit@watermelonkode.com?subject=VocabKit%20Account%20Deletion%20Request">Email a Deletion Request</a>
+      <p>Please do not include passwords, sign-in codes or other sensitive credentials in your message.</p>
+    </div>
+
+    <h2>More information</h2>
+    <ul>
+      <li><a href="../support/">VocabKit Support</a></li>
+      <li><a href="../privacy-policy/">Privacy Policy</a></li>
+    </ul>
+
+  </main>
+
+  <footer>
+    <nav class="foot-inner" aria-label="VocabKit links">
+      <a href="../">VocabKit</a>
+      <a href="../support/">Support</a>
+      <a href="../privacy-policy/">Privacy Policy</a>
+      <a href="../delete-account/">Delete Account</a>
+      <span>&copy; 2026 VocabKit, a watermelonKode product.</span>
+    </nav>
+  </footer>
+
+</body>
+</html>
