@@ -97,16 +97,16 @@
   <main class="page">
     <div class="kicker">VocabKit</div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective date: December 13, 2026</p>
+    <p class="updated">Effective date: December 15, 2026</p>
 
     <p>This Privacy Policy explains how watermelonKode ("we", "us") handles information in the VocabKit mobile app (the "App") and on the VocabKit pages of our website. VocabKit is a general-audience vocabulary learning app. If you have questions, contact us at <a href="mailto:vocabkit@watermelonkode.com">vocabkit@watermelonkode.com</a>.</p>
 
     <h2>1. Information we collect</h2>
     <ul>
-      <li><b>Account information.</b> When you open the App, it signs you in as a guest using Firebase Anonymous Authentication. This creates a random user ID that we link to your data in the App. A guest account is not fully anonymous: the ID is tied to your learning data, credits and purchases, and the services we use may also process device information. You can optionally create an account with an email address and password; if you do, we also store that email address and the profile details you add (such as a name or avatar). Your guest data is kept when you create an account.</li>
-      <li><b>Learning and app data.</b> Your learning progress, bookmarks and settings, the vocabulary packages you have unlocked, and your credit balance and credit history (including credits earned from rewarded ads).</li>
+      <li><b>Account information.</b> When you open the App, it signs you in as a guest using Firebase Anonymous Authentication. This creates a random user ID that we link to your data in the App. A guest account is not fully anonymous: the ID is tied to your learning data, credits and purchases, and the services we use may also process device information. You can optionally create an account with an email address and password; if you do, we also store that email address and the profile details you add (such as a name). Your guest data is kept when you create an account. On both iOS and Android, guest access and email-and-password accounts are currently the only ways to sign in; the App does not currently offer sign-in with Google or Sign in with Apple.</li>
+      <li><b>Learning and app data.</b> On our servers, we store the vocabulary packages you have unlocked and your credit balance and credit history (including credits earned from rewarded ads). Your learning progress, practice history and bookmarks are stored only on your device: they are not uploaded to our servers or synced between devices.</li>
       <li><b>Purchase information.</b> If you subscribe, Apple processes your payment. We and RevenueCat receive your subscription status and purchase details, but not your payment card number.</li>
-      <li><b>Advertising information.</b> If you choose to watch a rewarded ad, Google and its advertising partners process ad-related information as described in section 4.</li>
+      <li><b>Advertising information.</b> If you choose to watch a rewarded ad, Google and its advertising partners process ad-related information as described in section 4. To deliver the credits you earn, the App gives Google AdMob your VocabKit user ID with the ad.</li>
       <li><b>Analytics, only if you allow it.</b> See section 5.</li>
       <li><b>Diagnostics and device information.</b> Crash reports and technical information such as device type, operating system and app version, language, and IP address, which are processed when the App connects to our services.</li>
       <li><b>Messages you send us.</b> If you email us, we receive your email address and what you write.</li>
@@ -115,7 +115,7 @@
 
     <h2>2. How we use information</h2>
     <ul>
-      <li>To provide the App: sign-in, saving your progress, credits and unlocked packages, and subscriptions.</li>
+      <li>To provide the App: sign-in, saving your credits and unlocked packages, and subscriptions.</li>
       <li>To verify rewarded ads and give you the credits you earned.</li>
       <li>To keep the App secure, prevent abuse and fix crashes.</li>
       <li>With your permission, to understand how the App is used and improve it.</li>
@@ -135,7 +135,7 @@
     <p>Where we share information, it is to provide these services, to secure the App, or where required by law.</p>
 
     <h2>4. Advertising and tracking choices</h2>
-    <p>VocabKit does not show ads before, during or after normal study or practice. You may choose to watch a rewarded ad to earn credits. Ads are provided by Google AdMob, and we request ads suitable for a general audience. To credit you, our servers verify with Google that you completed the ad, using your VocabKit user ID.</p>
+    <p>VocabKit does not show ads before, during or after normal study or practice. You may choose to watch a rewarded ad to earn credits. Ads are provided by Google AdMob, and we request ads suitable for a general audience. To credit you, the App passes your VocabKit user ID (the identifier of your Firebase account) and a one-time reference for that ad view to Google AdMob. When you finish the ad, Google sends them back to our servers in a signed server-side verification message, which we check before adding the credits to your account. We do not give AdMob your name or email address for this.</p>
     <p>Google's User Messaging Platform may ask for your privacy choices where required, for example in the European Economic Area, the United Kingdom and some U.S. states. You can review or change them in the App under <b>Profile</b> when the option is shown. Depending on your choices and where you live, advertising partners may use identifiers, device and app information, and ad interaction data to show and measure ads, including personalized ads.</p>
     <p>On iOS, you may also be asked for permission to track your activity across other companies' apps and websites. If you allow it, Google may use your device's advertising identifier for advertising purposes. If you decline, you can still watch rewarded ads and earn the same credits. VocabKit's own code does not read your advertising identifier. You can change this permission at any time in your iOS settings. Your choice does not confirm your age and does not replace your other privacy choices.</p>
     <p>You can report an inappropriate ad in the App under <b>Profile</b> then <b>Settings</b>.</p>
@@ -151,7 +151,7 @@
 
     <h2>7. Retention, security and deletion</h2>
     <p>We keep your account data for as long as your account exists, unless we need to keep some of it longer for security, fraud prevention or legal reasons. We do not publish a fixed retention schedule.</p>
-    <p><b>Deleting your account.</b> You can delete your account in the App for both guest and registered accounts: <b>Profile</b>, then <b>Delete Account</b>. This deletes the data we store for your account (profile, credits and credit history, subscription record, unlocked packages, progress and related records), your RevenueCat customer record, and your sign-in account. We keep a minimal deletion marker tied to your account ID so that late requests cannot recreate it, and short-lived delivery records from our subscription service. Information held by Apple, Google and other providers under their own policies, copies in their backups or logs, and Analytics data already sent are not deleted automatically. If you cannot use the App, see <a href="../delete-account/">how to request help</a>.</p>
+    <p><b>Deleting your account.</b> You can delete your account in the App for both guest and registered accounts: <b>Profile</b>, then <b>Delete Account</b>. This deletes the data we store for your account (profile, credits and credit history, subscription record, unlocked packages and related records), your RevenueCat customer record, and your sign-in account, and removes your learning progress and bookmarks from the device you use to delete the account. We keep a minimal deletion marker tied to your account ID so that late requests cannot recreate it, and short-lived delivery records from our subscription service. Information held by Apple, Google and other providers under their own policies, copies in their backups or logs, and Analytics data already sent are not deleted automatically. If you cannot use the App, see <a href="../delete-account/">how to request help</a>.</p>
     <p><b>Security.</b> Data is sent over encrypted connections, and changes to credits, subscriptions and package access are made only on our servers. No system is completely secure.</p>
 
     <h2>8. Children's privacy</h2>
