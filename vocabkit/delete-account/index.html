@@ -108,7 +108,7 @@
   <main class="page">
     <div class="kicker">VocabKit</div>
     <h1>Delete Your VocabKit Account</h1>
-    <p class="lead">You can delete your VocabKit account directly inside the app. This works for both guest accounts and registered accounts.</p>
+    <p class="lead">You can delete your VocabKit account directly inside the app on iOS and Android. This works for both guest accounts and registered accounts.</p>
 
     <h2>How to delete your account in the app</h2>
     <ol>
@@ -122,18 +122,22 @@
     <p>Deleting your account is permanent and cannot be undone. Our servers delete:</p>
     <ul>
       <li>The data stored for your account in our database: your profile, credit balance and credit history, subscription record, unlocked vocabulary packages and related request records.</li>
-      <li>Your customer record at RevenueCat, the service we use to manage subscriptions.</li>
+      <li>For registered accounts, your customer record at RevenueCat, the service we use to manage subscriptions. A guest account's RevenueCat record uses an anonymous RevenueCat identifier that is not linked to your VocabKit account ID, so it is not deleted by account deletion and RevenueCat may keep it under its own policies.</li>
       <li>Your sign-in (Firebase Authentication) account.</li>
     </ul>
-    <p>The app also removes your account data from the device, including your learning progress and bookmarks, which are stored only on the device.</p>
-    <p><b>Some records remain.</b> We keep a minimal deletion marker tied to your account ID, so that late or repeated requests cannot recreate the account. Delivery records from our subscription service are kept for a limited time. Information held by Apple (such as your purchase history) and by Google or other service providers is governed by their own policies, and usage analytics you opted in to is tied to a pseudonymous app-instance identifier rather than to your account, so it is not deleted automatically. See our <a href="../privacy-policy/">Privacy Policy</a> for details.</p>
+    <p>The app also removes your account data from the device, including your learning progress and bookmarks, which are stored only on the device. We do not set a fixed retention period for the data described below; see our <a href="../privacy-policy/#retention">Privacy Policy</a>.</p>
+    <p><b>Some records remain.</b> We keep a minimal deletion marker tied to your account ID, so that late or repeated requests cannot recreate the account. Delivery records from our subscription service are kept for a limited time. Information held by Apple and Google (such as your purchase history in the App Store or Google Play) and by other service providers, including Firebase crash reports and diagnostics, push notification identifiers, advertising and Android ML Kit data, is governed by their own policies, and usage analytics you opted in to is tied to a pseudonymous app-instance identifier rather than to your account, so it is not deleted automatically. See our <a href="../privacy-policy/">Privacy Policy</a> for details.</p>
 
     <div class="callout">
-      <p><b>Deleting your account does not cancel your subscription.</b> If you have an active VocabKit Premium subscription, cancel it separately in your Apple ID subscription settings (on iPhone: Settings, then your name, then Subscriptions). Otherwise Apple may continue to charge you.</p>
+      <p><b>Deleting your account does not cancel your subscription.</b> Deleting your VocabKit account does not automatically cancel an active Apple App Store or Google Play subscription. If you have an active VocabKit Premium subscription, cancel it separately with the store you bought it from. Otherwise the store may continue to charge you.</p>
+      <ul>
+        <li><b>iPhone or iPad (Apple):</b> Settings, then your name, then Subscriptions, then VocabKit. See <a href="https://support.apple.com/en-us/118428" target="_blank" rel="noopener">Apple's instructions</a>.</li>
+        <li><b>Android (Google Play):</b> open the Google Play Store, tap your profile icon, then Payments &amp; subscriptions, then Subscriptions, then VocabKit, then Cancel subscription. You can also go to <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">play.google.com/store/account/subscriptions</a>. See <a href="https://support.google.com/googleplay/answer/7018481" target="_blank" rel="noopener">Google's instructions</a>.</li>
+      </ul>
     </div>
 
     <h2>If you cannot open the app</h2>
-    <p>If you cannot sign in or no longer have the app, you can ask us for help by email. Sending an email does not delete anything by itself: we will first need to verify that the account is yours, and we may ask for information to help with that. Some guest accounts cannot be verified without access to the app.</p>
+    <p>If you cannot sign in or no longer have the app, you can ask us to delete your VocabKit account by email, without reinstalling the app. Sending an email does not delete anything by itself: we will first need to verify that the account is yours, and we may ask for information to help with that. Guest accounts have no email address or password, so some guest accounts cannot be verified, and therefore cannot be deleted by email request, without access to the app on the device where the guest account was created. If you still have the app on that device, deleting the account in the app is the most reliable option. Tell us which store you used (Apple App Store or Google Play) and which email address, if any, is on your account.</p>
     <div class="email-card">
       <div class="email-label">Account deletion requests</div>
       <p class="email-address">vocabkit@watermelonkode.com</p>
