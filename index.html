@@ -6,7 +6,7 @@
 
   <!-- ===================== SEO / META ===================== -->
   <title>watermelonKode | Software Studio</title>
-  <meta name="description" content="watermelonKode is an independent studio building VocabKit, a vocabulary app for people who live, work, and learn in a second language. Join the waitlist." />
+  <meta name="description" content="watermelonKode is an independent studio building VocabKit, a vocabulary app for people who live, work, and learn in a second language. Join the Android closed beta or the iOS waitlist." />
   <link rel="canonical" href="https://watermelonkode.com/" />
   <meta name="robots" content="index, follow" />
 
@@ -14,11 +14,17 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://watermelonkode.com/" />
   <meta property="og:title" content="watermelonKode | Software Studio" />
-  <meta property="og:description" content="An independent studio building tools for life in a second language. VocabKit is almost here. Join the waitlist." />
+  <meta property="og:description" content="An independent studio building tools for life in a second language. VocabKit is in Android closed beta and coming soon to iOS." />
+  <meta property="og:image" content="https://watermelonkode.com/assets/og-watermelonkode.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="watermelonKode logo with the words: Building useful software products for everyday growth." />
   <meta property="og:site_name" content="watermelonKode" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="watermelonKode | Software Studio" />
-  <meta name="twitter:description" content="An independent studio building tools for life in a second language. VocabKit is almost here. Join the waitlist." />
+  <meta name="twitter:description" content="An independent studio building tools for life in a second language. VocabKit is in Android closed beta and coming soon to iOS." />
+  <meta name="twitter:image" content="https://watermelonkode.com/assets/og-watermelonkode.png" />
+  <meta name="twitter:image:alt" content="watermelonKode logo with the words: Building useful software products for everyday growth." />
 
   <!-- Favicon: real watermelonKode logo, versioned to force browsers to drop any stale cached icon -->
   <link rel="icon" type="image/svg+xml" href="assets/watermelonkode-new-logo.svg?v=4" sizes="any">
@@ -45,13 +51,16 @@
 
       --text: #F0EDE8;
       --text-dim: #A6A29D;
-      --text-faint: #6C6964;
+      --text-faint: #8C8882;
 
       /* watermelonKode red scale */
       --red: #FF3030;
       --red-light: #FF7272;
       --red-deep: #DA4545;
       --btn-text: #FFFFFF;
+      /* Button gradient, dark enough for white text at WCAG AA (4.5:1) */
+      --btn-from: #B83434;
+      --btn-to: #D43D3D;
 
       --maxw: 1080px;
       --font: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -59,7 +68,7 @@
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; } /* clears the sticky nav */
 
     body {
       font-family: var(--font);
@@ -93,12 +102,13 @@
       border-bottom: 1px solid var(--border-soft);
     }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.0625rem; letter-spacing: -0.01em; }
+    .brand { min-height: 44px; display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.0625rem; letter-spacing: -0.01em; }
     .brand b { font-weight: 800; }
     .brand span { color: var(--text-dim); font-weight: 600; }
     .logo-mark { width: 24px; height: 24px; border-radius: 7px; display: block; flex-shrink: 0; }
 
     .nav-cta {
+      display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap;
       font-size: 0.875rem; font-weight: 600;
       padding: 9px 18px; border-radius: 999px;
       border: 1px solid var(--border);
@@ -149,7 +159,7 @@
       font-size: 0.9375rem; font-weight: 700;
       padding: 15px 28px; border-radius: 999px;
       color: var(--btn-text);
-      background: linear-gradient(135deg, var(--red-deep), var(--red));
+      background: linear-gradient(135deg, var(--btn-from), var(--btn-to));
       box-shadow: 0 8px 30px -8px rgba(255,96,96,0.5);
       transition: transform .2s ease, box-shadow .2s ease;
     }
@@ -186,6 +196,8 @@
     }
     .product-line { margin-top: 16px; font-size: clamp(1.125rem, 2.4vw, 1.5rem); color: var(--text); font-weight: 500; letter-spacing: -0.01em; line-height: 1.4; }
 
+    .product-actions { margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap; }
+
     .features { margin-top: 44px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
     .feature { padding-top: 22px; border-top: 1px solid var(--border); }
     .feature .mark { display: flex; align-items: center; gap: 10px; }
@@ -206,12 +218,12 @@
     .foot-brand { display: flex; align-items: center; gap: 9px; font-weight: 700; }
     .foot-brand .logo-mark { width: 20px; height: 20px; }
     .foot-meta { font-size: 0.8125rem; color: var(--text-faint); }
-    .foot-meta a { color: var(--text-dim); }
+    .foot-meta a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text-dim); }
     .foot-meta a:hover { color: var(--text); }
 
-    .socials { display: flex; flex-wrap: wrap; gap: 14px 24px; max-width: 460px; justify-content: flex-end; }
+    .socials { display: flex; flex-wrap: wrap; gap: 0 24px; max-width: 460px; justify-content: flex-end; }
     .socials a {
-      display: inline-flex; align-items: center; gap: 7px;
+      display: inline-flex; align-items: center; gap: 7px; min-width: 44px; min-height: 44px;
       font-size: 0.8125rem; font-weight: 500;
       color: var(--text-dim);
       transition: color .2s ease;
@@ -231,6 +243,7 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, .reveal { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; }
+      .glow { transform: translateX(-50%) !important; } /* keep the hero glow centred */
     }
 
     @media (max-width: 760px) {
@@ -241,7 +254,20 @@
       .foot-inner { flex-direction: column; align-items: flex-start; }
       .socials { max-width: none; }
     }
+
+    @media (max-width: 480px) {
+      .hero-actions, .product-actions { flex-direction: column; }
+      .hero-actions a, .product-actions a { justify-content: center; }
+      .panel { padding: 28px 20px; }
+    }
+
+    @media (max-width: 360px) {
+      .nav .wrap { padding: 0 16px; }
+      .brand { gap: 7px; font-size: 0.9375rem; }
+      .nav-cta { font-size: 0.8125rem; padding: 9px 12px; }
+    }
   </style>
+  <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
 
@@ -251,7 +277,7 @@
         <img src="assets/watermelonkode-new-logo.svg" alt="" class="logo-mark" aria-hidden="true" />
         <span>watermelon<b style="color:var(--text)">Kode</b></span>
       </a>
-      <a href="#waitlist" class="nav-cta">Join the waitlist</a>
+      <a href="/vocabkit/#android-beta" class="nav-cta">Join Android Beta</a>
     </div>
   </nav>
 
@@ -265,8 +291,8 @@
       <h1>Building useful software products <span class="hl">for everyday growth.</span></h1>
       <p class="sub">We build thoughtful digital products designed to help people learn, improve, and achieve more in their daily lives.</p>
       <div class="hero-actions">
-        <a href="#waitlist" class="btn-primary">
-          Join the VocabKit waitlist
+        <a href="/vocabkit/#android-beta" class="btn-primary">
+          Join Android Beta
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
         <a href="/vocabkit/" class="btn-ghost">See what we are building</a>
@@ -282,15 +308,22 @@
           <div class="product-name">
             <img src="assets/vocabkit-logo.png" alt="VocabKit logo" class="product-logo" />
             <h2>VocabKit</h2>
-            <span class="tag">Coming soon</span>
+            <span class="tag">Android Closed Beta &middot; iOS Coming Soon</span>
           </div>
-          <p class="product-line">Master the words you need, in the language you are learning.</p>
+          <p class="product-line">Master the English words you need, at the moment you need them.</p>
+          <div class="product-actions">
+            <a href="/vocabkit/#android-beta" class="btn-primary">
+              Join Android Beta
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="/vocabkit/#waitlist" class="btn-ghost">Join iOS Waitlist</a>
+          </div>
         </div>
 
         <div class="features">
           <div class="feature">
-            <div class="mark"><span class="glow-dot" aria-hidden="true"></span><h3>Words in real context</h3></div>
-            <p>Every word is shown the way you will actually meet it. In a sentence, a message, a moment from real life. Never a definition on its own.</p>
+            <div class="mark"><span class="glow-dot" aria-hidden="true"></span><h3>Learn in Real Context</h3></div>
+            <p>Learn words through meaningful sentences rather than isolated definitions.</p>
           </div>
           <div class="feature">
             <div class="mark"><span class="glow-dot" aria-hidden="true"></span><h3>Built for B1 to C2</h3></div>
@@ -307,12 +340,13 @@
 
   <section class="waitlist" id="waitlist">
     <div class="wrap">
-      <h2 class="reveal">Be first to try VocabKit.</h2>
-      <p class="sub reveal">Join the waitlist and be first to know when we launch, plus the occasional vocab tip along the way.</p>
+      <h2 class="reveal">VocabKit is Coming to iOS</h2>
+      <p class="sub reveal">Join the waitlist and be notified when VocabKit launches on the App Store.</p>
 
       <div class="signup reveal">
         <div class="launchlist-widget" data-key-id="xyvune" data-height="180px"></div>
-        <p class="reassure"><span class="dot" aria-hidden="true"></span> No spam. Unsubscribe anytime.</p>
+        <noscript><p class="reassure"><span>The sign-up form needs JavaScript. You can also email <a href="mailto:vocabkit@watermelonkode.com" style="text-decoration: underline;">vocabkit@watermelonkode.com</a>.</span></p></noscript>
+        <p class="reassure"><span class="dot" aria-hidden="true"></span> Unsubscribe anytime.</p>
       </div>
     </div>
   </section>
@@ -378,6 +412,12 @@
     } else {
       els.forEach(el => el.classList.add('in'));
     }
+
+    // Name the LaunchList iframe for screen readers once its widget has added it
+    document.addEventListener('DOMContentLoaded', () => {
+      const frame = document.querySelector('.launchlist-widget iframe');
+      if (frame) frame.title = 'VocabKit iOS waitlist sign-up form';
+    });
   </script>
 
 </body>

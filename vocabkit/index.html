@@ -5,18 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>VocabKit | Vocabulary that keeps up with you</title>
-  <meta name="description" content="VocabKit is a vocabulary app for people who already understand English, but need the right word at the right moment. Join the waitlist for launch updates." />
+  <meta name="description" content="Expand your English vocabulary through real sentences and meaningful context. Join the VocabKit Android closed beta or the iOS waitlist." />
   <link rel="canonical" href="https://watermelonkode.com/vocabkit/" />
   <meta name="robots" content="index, follow" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://watermelonkode.com/vocabkit/" />
   <meta property="og:title" content="VocabKit | Vocabulary that keeps up with you" />
-  <meta property="og:description" content="You already understand English. VocabKit helps you expand the words you can use. Join the waitlist." />
+  <meta property="og:description" content="Android closed beta is now open. VocabKit is coming soon to iOS." />
+  <meta property="og:image" content="https://watermelonkode.com/assets/og-vocabkit.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="VocabKit logo with the words: You already understand English. Let's expand the words you can use." />
   <meta property="og:site_name" content="watermelonKode" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="VocabKit | Vocabulary that keeps up with you" />
-  <meta name="twitter:description" content="You already understand English. VocabKit helps you expand the words you can use. Join the waitlist." />
+  <meta name="twitter:description" content="Android closed beta is now open. VocabKit is coming soon to iOS." />
+  <meta name="twitter:image" content="https://watermelonkode.com/assets/og-vocabkit.png" />
+  <meta name="twitter:image:alt" content="VocabKit logo with the words: You already understand English. Let's expand the words you can use." />
 
   <link rel="icon" href="../assets/watermelonkode-favicon.png?v=3" sizes="any">
   <meta name="theme-color" content="#000000" />
@@ -37,12 +43,15 @@
 
       --text: #F0EDE8;
       --text-dim: #A6A29D;
-      --text-faint: #6C6964;
+      --text-faint: #8C8882;
 
       --red: #FF6060;
       --red-light: #FF7272;
       --red-deep: #DA4545;
       --btn-text: #FFFFFF;
+      /* Button gradient, dark enough for white text at WCAG AA (4.5:1) */
+      --btn-from: #B83434;
+      --btn-to: #D43D3D;
       --success: #1D9E75;
 
       --maxw: 1080px;
@@ -50,7 +59,7 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; } /* clears the sticky nav */
 
     body {
       font-family: var(--font);
@@ -66,6 +75,8 @@
     ::selection { background: rgba(255,96,96,0.30); color: #fff; }
     :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; border-radius: 4px; }
 
+    .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
     .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
 
     .nav {
@@ -75,17 +86,18 @@
       border-bottom: 1px solid var(--border-soft);
     }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.0625rem; letter-spacing: -0.01em; }
+    .brand { display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; margin-left: -10px; gap: 10px; font-weight: 700; font-size: 1.0625rem; letter-spacing: -0.01em; }
     .logo-mark { width: 24px; height: 24px; border-radius: 7px; display: block; flex-shrink: 0; }
     .breadcrumb { display: flex; align-items: center; gap: 8px; color: var(--text-faint); font-size: 0.8125rem; }
     .breadcrumb a { color: var(--text-dim); font-weight: 600; }
     .breadcrumb a:hover { color: var(--text); }
 
     .nav-cta {
+      display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap;
       font-size: 0.875rem; font-weight: 600;
       padding: 9px 18px; border-radius: 999px;
       color: var(--btn-text);
-      background: linear-gradient(135deg, var(--red-deep), var(--red));
+      background: linear-gradient(135deg, var(--btn-from), var(--btn-to));
       box-shadow: 0 6px 20px -8px rgba(255,96,96,0.55);
       transition: transform .2s ease, box-shadow .2s ease;
     }
@@ -108,6 +120,7 @@
       border: 1px solid var(--border);
       background: rgba(255,96,96,0.06);
     }
+    .platforms span { white-space: nowrap; }
     .eyebrow img { width: 16px; height: 16px; border-radius: 5px; flex-shrink: 0; }
 
     h1 {
@@ -126,7 +139,7 @@
       font-size: 0.9375rem; font-weight: 700;
       padding: 15px 28px; border-radius: 999px;
       color: var(--btn-text);
-      background: linear-gradient(135deg, var(--red-deep), var(--red));
+      background: linear-gradient(135deg, var(--btn-from), var(--btn-to));
       box-shadow: 0 8px 30px -8px rgba(255,96,96,0.5);
       transition: transform .2s ease, box-shadow .2s ease;
     }
@@ -142,9 +155,11 @@
     }
     .btn-ghost:hover { color: var(--text); border-color: var(--text-faint); }
 
+    .hero-note { margin-top: 18px; font-size: 0.875rem; color: var(--text-dim); }
+
     .small-links { margin-top: 20px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
     .btn-small {
-      display: inline-flex; align-items: center; gap: 7px;
+      display: inline-flex; align-items: center; gap: 7px; min-height: 44px;
       font-size: 0.8125rem; font-weight: 600;
       padding: 9px 16px; border-radius: 999px;
       color: var(--text-dim);
@@ -153,6 +168,28 @@
     }
     .btn-small:hover { color: var(--text); border-color: var(--text-faint); }
     .btn-small svg { width: 13px; height: 13px; }
+
+    .beta { padding: 0 0 40px; }
+    .beta-intro { margin-top: 16px; max-width: 58ch; font-size: 1.0625rem; color: var(--text-dim); }
+    .beta-note { margin-top: 18px; max-width: 68ch; padding-left: 16px; border-left: 3px solid var(--red-light); font-weight: 600; }
+    .steps { list-style: none; margin-top: 32px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .step { display: flex; flex-direction: column; align-items: flex-start; border: 1px solid var(--border); background: var(--bg-card); border-radius: 20px; padding: 26px; }
+    .step-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red-light); }
+    .step h3 { margin-top: 8px; font-size: 1.125rem; font-weight: 700; letter-spacing: -0.01em; }
+    .step p { margin: 8px 0 20px; font-size: 0.9375rem; color: var(--text-dim); }
+    .btn-step {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px;
+      margin-top: auto; padding: 10px 20px; border-radius: 999px;
+      font-size: 0.9375rem; font-weight: 700; color: var(--text);
+      border: 1px solid var(--red-light); background: rgba(255,96,96,0.08);
+      transition: background .2s ease;
+    }
+    .btn-step:hover { background: rgba(255,96,96,0.18); }
+    .beta-help { margin-top: 12px; max-width: 72ch; font-size: 0.9375rem; color: var(--text-dim); }
+    .steps + .beta-help { margin-top: 28px; }
+    .beta-help strong { color: var(--text); }
+    .beta-help a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+    .beta-thanks { margin-top: 24px; font-size: 1.0625rem; font-weight: 700; }
 
     .product { padding: 20px 0 90px; }
     .panel {
@@ -165,6 +202,7 @@
     .panel h2 { margin-top: 14px; font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 800; letter-spacing: -0.03em; max-width: 22ch; }
 
     .features { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .features-app { margin-top: 36px; grid-template-columns: repeat(2, 1fr); }
     .feature { padding-top: 22px; border-top: 1px solid var(--border); }
     .feature h3 { font-size: 1.0625rem; font-weight: 700; letter-spacing: -0.01em; display: flex; align-items: center; gap: 9px; }
     .feature h3 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--red-light); box-shadow: 0 0 8px rgba(255,114,114,0.8); flex-shrink: 0; }
@@ -196,18 +234,39 @@
     .built-by a:hover { color: var(--text); }
     .foot-meta { font-size: 0.8125rem; color: var(--text-faint); }
     .foot-meta a { color: var(--text-dim); }
+    .foot-links { display: flex; flex-wrap: wrap; column-gap: 20px; }
+    .foot-links a, .foot-mail, .back-row a { display: inline-flex; align-items: center; min-height: 44px; }
     .foot-meta a:hover { color: var(--text); }
     .socials { display: flex; gap: 20px; font-size: 0.8125rem; }
-    .socials a { color: var(--text-dim); font-weight: 500; transition: color .2s ease; }
+    .socials a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; color: var(--text-dim); font-weight: 500; transition: color .2s ease; }
     .socials a:hover { color: var(--text); }
     .back-row { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--border-soft); }
 
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+      .nav-cta:hover, .btn-primary:hover { transform: none; }
+    }
+
     @media (max-width: 760px) {
+      .hero { padding: 64px 0 56px; }
+      .steps { grid-template-columns: 1fr; gap: 14px; }
       .features { grid-template-columns: 1fr; gap: 0; }
+      .features-app { margin-top: 0; }
       .feature { padding: 22px 0; border-top: 1px solid var(--border); }
-      .feature:first-child { padding-top: 6px; }
+      .features:not(.features-app) .feature:first-child { padding-top: 6px; }
       .voice-grid { grid-template-columns: 1fr; }
       .foot-inner { flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (max-width: 480px) {
+      .eyebrow { letter-spacing: 0.06em; }
+      .platforms { display: inline-flex; flex-wrap: wrap; justify-content: center; column-gap: 6px; }
+      .hero-actions { flex-direction: column; }
+      .hero-actions a { justify-content: center; }
+      .panel { padding: 28px 20px; }
+      .step { padding: 22px 20px; }
+      .btn-step { width: 100%; }
     }
   </style>
 </head>
@@ -216,13 +275,13 @@
   <nav class="nav">
     <div class="wrap nav-inner">
       <div class="breadcrumb">
-        <a href="/" class="brand">
+        <a href="/" class="brand" aria-label="watermelonKode home">
           <img src="../assets/watermelonkode-logo.png" alt="" class="logo-mark" aria-hidden="true" />
         </a>
-        <span>/</span>
+        <span aria-hidden="true">/</span>
         <span style="color: var(--text);">VocabKit</span>
       </div>
-      <a href="#waitlist" class="nav-cta">Join the waitlist</a>
+      <a href="#android-beta" class="nav-cta">Join Android Beta</a>
     </div>
   </nav>
 
@@ -231,17 +290,18 @@
     <div class="wrap">
       <span class="eyebrow">
         <img src="../assets/vocabkit-logo.png" alt="" aria-hidden="true" />
-        Preparing for iOS launch
+        <span class="platforms"><span>Android Closed Beta</span> &middot; <span>iOS Coming Soon</span></span>
       </span>
       <h1>You already understand English. <span class="hl">Let's expand the words you can use.</span></h1>
       <p class="sub">VocabKit helps you grow your vocabulary through real sentences and meaningful context, so you can communicate more naturally, confidently, and precisely every day.</p>
       <div class="hero-actions">
-        <a href="#waitlist" class="btn-primary">
-          Join the waitlist
+        <a href="#android-beta" class="btn-primary">
+          Join Android Beta
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
-        <a href="#product" class="btn-ghost">See how it works</a>
+        <a href="#waitlist" class="btn-ghost">Join iOS Waitlist</a>
       </div>
+      <p class="hero-note">The Android beta is free to join and requires a Google account.</p>
       <div class="small-links">
         <a href="privacy-policy/" class="btn-small">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6l7-3z"/></svg>
@@ -253,6 +313,48 @@
     </div>
   </header>
 
+  <section class="beta" id="android-beta" aria-labelledby="android-beta-title">
+    <div class="wrap">
+      <div class="panel">
+        <div class="kicker">Android closed beta</div>
+        <h2 id="android-beta-title">Become an Android Beta Tester</h2>
+        <p class="beta-intro">Try VocabKit before its public launch and help shape the future of vocabulary learning.</p>
+        <p class="beta-note">Use the same Google account for all steps, including the Google Play Store on your Android device.</p>
+
+        <ol class="steps" role="list">
+          <li class="step">
+            <span class="step-label">Step 1</span>
+            <h3>Join the Google Group</h3>
+            <p>Join our Android beta testers community to get access to the closed test.</p>
+            <a href="https://groups.google.com/g/vocabkit-android-beta-testers" class="btn-step" target="_blank" rel="noopener">Join Google Group <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6"/><path d="M11 13l9 -9"/><path d="M15 4h5v5"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+          </li>
+          <li class="step">
+            <span class="step-label">Step 2</span>
+            <h3>Open the testing invitation</h3>
+            <p>Open the Google Play testing invitation using the same Google account.</p>
+            <a href="https://play.google.com/apps/testing/com.watermelonkode.vocabkit" class="btn-step" target="_blank" rel="noopener">Open Testing Invitation <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6"/><path d="M11 13l9 -9"/><path d="M15 4h5v5"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+          </li>
+          <li class="step">
+            <span class="step-label">Step 3</span>
+            <h3>Become a tester</h3>
+            <p>Tap &ldquo;Become a tester&rdquo; to join the VocabKit closed testing program.</p>
+          </li>
+          <li class="step">
+            <span class="step-label">Step 4</span>
+            <h3>Download VocabKit</h3>
+            <p>Download VocabKit from Google Play and start expanding your English vocabulary.</p>
+            <a href="https://play.google.com/store/apps/details?id=com.watermelonkode.vocabkit" class="btn-step" target="_blank" rel="noopener">Download VocabKit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6"/><path d="M11 13l9 -9"/><path d="M15 4h5v5"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+          </li>
+        </ol>
+
+        <p class="beta-help"><strong>Can&rsquo;t find VocabKit on Google Play?</strong> Make sure you&rsquo;ve completed all previous steps and are using the same Google account. Access may take a little while to activate.</p>
+        <p class="beta-help">Need help? Email <a href="mailto:vocabkit@watermelonkode.com?subject=VocabKit%20Android%20Beta">vocabkit@watermelonkode.com</a>.</p>
+        <p class="beta-help">Google Groups and Google Play are external services run by Google, with their own terms and privacy policies.</p>
+        <p class="beta-thanks">Thank you for being one of our first users. Let&rsquo;s build VocabKit together!</p>
+      </div>
+    </div>
+  </section>
+
   <section class="product" id="product">
     <div class="wrap">
       <div class="panel">
@@ -261,8 +363,8 @@
 
         <div class="features">
           <div class="feature">
-            <h3><span class="dot" aria-hidden="true"></span>Real context, every time</h3>
-            <p>Every word arrives inside a sentence you would actually hear or say. Never a definition floating on its own with nothing to hold onto.</p>
+            <h3><span class="dot" aria-hidden="true"></span>Learn in Real Context</h3>
+            <p>Learn words through meaningful sentences rather than isolated definitions.</p>
           </div>
           <div class="feature">
             <h3><span class="dot" aria-hidden="true"></span>Built for B1 to C2</h3>
@@ -273,6 +375,25 @@
             <p>From slang to boardroom terms, build the vocabulary that actually matters for your studies, your work, and your life.</p>
           </div>
         </div>
+
+        <div class="features features-app">
+          <div class="feature">
+            <h3><span class="dot" aria-hidden="true"></span>Free Vocabulary Packages</h3>
+            <p>Start learning with selected vocabulary packages without spending credits.</p>
+          </div>
+          <div class="feature">
+            <h3><span class="dot" aria-hidden="true"></span>Practice with LetterLock</h3>
+            <p>Challenge yourself with VocabKit&rsquo;s word game and practice spelling and vocabulary recall.</p>
+          </div>
+          <div class="feature">
+            <h3><span class="dot" aria-hidden="true"></span>20 Supported Languages</h3>
+            <p>Learn English with the app and translations in your own language. Choose from 20 supported languages to personalize your learning experience.</p>
+          </div>
+          <div class="feature">
+            <h3><span class="dot" aria-hidden="true"></span>Start Without Registration</h3>
+            <p>Start learning as a guest. Creating an account is optional.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -281,7 +402,7 @@
     <div class="wrap">
       <div class="voices-head">
         <h2>Built for two kinds of ambition.</h2>
-        <p>You don't need to be one or the other. Most people are a bit of both.</p>
+        <p>Two examples of the learners we design for, not customer reviews. Most people are a bit of both.</p>
       </div>
       <div class="voice-grid">
         <div class="voice-card">
@@ -298,11 +419,12 @@
 
   <section class="waitlist" id="waitlist">
     <div class="wrap">
-      <h2>Be first to try VocabKit.</h2>
-      <p class="sub">Join the waitlist and be first to know when VocabKit launches on iOS, plus the occasional vocab tip along the way.</p>
+      <h2>VocabKit is Coming to iOS</h2>
+      <p class="sub">Join the waitlist and be notified when VocabKit launches on the App Store.</p>
       <div class="signup">
         <div class="launchlist-widget" data-key-id="xyvune" data-height="180px"></div>
-        <p class="reassure"><span class="dot-live" aria-hidden="true"></span> No spam. Unsubscribe anytime.</p>
+        <noscript><p class="reassure"><span>The sign-up form needs JavaScript. You can also email <a href="mailto:vocabkit@watermelonkode.com" style="text-decoration: underline;">vocabkit@watermelonkode.com</a>.</span></p></noscript>
+        <p class="reassure"><span class="dot-live" aria-hidden="true"></span> Unsubscribe anytime.</p>
       </div>
     </div>
   </section>
@@ -315,8 +437,8 @@
             <img src="../assets/watermelonkode-logo.png" alt="" aria-hidden="true" />
             Designed and built by <a href="/">watermelonKode</a>
           </div>
-          <div class="foot-meta"><a href="mailto:vocabkit@watermelonkode.com">vocabkit@watermelonkode.com</a></div>
-          <div class="foot-meta"><a href="support/">Support</a> &middot; <a href="privacy-policy/">Privacy Policy</a> &middot; <a href="delete-account/">Delete Account</a></div>
+          <div class="foot-meta"><a class="foot-mail" href="mailto:vocabkit@watermelonkode.com">vocabkit@watermelonkode.com</a></div>
+          <nav class="foot-meta foot-links" aria-label="VocabKit support and legal"><a href="support/">Support</a><a href="privacy-policy/">Privacy Policy</a><a href="terms-of-use/">Terms of Use</a><a href="delete-account/">Delete Account</a></nav>
           <div class="foot-meta">&copy; 2026 VocabKit, a watermelonKode product.</div>
         </div>
         <nav class="socials" aria-label="VocabKit on social media">
@@ -330,6 +452,14 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    // Name the LaunchList iframe for screen readers once its widget has added it
+    document.addEventListener('DOMContentLoaded', () => {
+      const frame = document.querySelector('.launchlist-widget iframe');
+      if (frame) frame.title = 'VocabKit iOS waitlist sign-up form';
+    });
+  </script>
 
 </body>
 </html>
