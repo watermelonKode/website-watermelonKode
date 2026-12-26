@@ -186,9 +186,13 @@
     }
     .btn-step:hover { background: rgba(255,96,96,0.18); }
     .beta-help { margin-top: 12px; max-width: 72ch; font-size: 0.9375rem; color: var(--text-dim); }
-    .steps + .beta-help { margin-top: 28px; }
+    .beta-stay { margin-top: 20px; padding: 20px 26px; border: 1px solid rgba(255,96,96,0.28); border-radius: 20px; background: rgba(255,96,96,0.06); }
+    .beta-stay h3 { font-size: 1.0625rem; font-weight: 700; letter-spacing: -0.01em; }
+    .beta-stay p { margin-top: 8px; max-width: 72ch; font-size: 0.9375rem; color: var(--text-dim); }
+    .beta-stay a { overflow-wrap: anywhere; }
+    .beta-stay + .beta-help { margin-top: 28px; }
     .beta-help strong { color: var(--text); }
-    .beta-help a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+    .beta-help a, .beta-stay a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
     .beta-thanks { margin-top: 24px; font-size: 1.0625rem; font-weight: 700; }
 
     .product { padding: 20px 0 90px; }
@@ -251,6 +255,7 @@
     @media (max-width: 760px) {
       .hero { padding: 64px 0 56px; }
       .steps { grid-template-columns: 1fr; gap: 14px; }
+      .beta-stay { margin-top: 14px; }
       .features { grid-template-columns: 1fr; gap: 0; }
       .features-app { margin-top: 0; }
       .feature { padding: 22px 0; border-top: 1px solid var(--border); }
@@ -347,6 +352,12 @@
           </li>
         </ol>
 
+        <div class="beta-stay">
+          <h3>Stay in the beta for at least 14 days</h3>
+          <p>Please remain opted in to the Google Play testing program for at least 14 consecutive days. Your participation helps us bring VocabKit to everyone.</p>
+          <p>Explore VocabKit, practice new words, and share your feedback at <a href="mailto:vocabkit@watermelonkode.com?subject=VocabKit%20Android%20Beta">vocabkit@watermelonkode.com</a> to help us improve the app before its public launch.</p>
+        </div>
+
         <p class="beta-help"><strong>Can&rsquo;t find VocabKit on Google Play?</strong> Make sure you&rsquo;ve completed all previous steps and are using the same Google account. Access may take a little while to activate.</p>
         <p class="beta-help">Need help? Email <a href="mailto:vocabkit@watermelonkode.com?subject=VocabKit%20Android%20Beta">vocabkit@watermelonkode.com</a>.</p>
         <p class="beta-help">Google Groups and Google Play are external services run by Google, with their own terms and privacy policies.</p>
@@ -420,11 +431,11 @@
   <section class="waitlist" id="waitlist">
     <div class="wrap">
       <h2>VocabKit is Coming to iOS</h2>
-      <p class="sub">Join the waitlist and be notified when VocabKit launches on the App Store.</p>
+      <p class="sub">Join the waitlist to hear when VocabKit launches on iOS, receive product updates, and discover occasional vocabulary tips.</p>
       <div class="signup">
         <div class="launchlist-widget" data-key-id="xyvune" data-height="180px"></div>
         <noscript><p class="reassure"><span>The sign-up form needs JavaScript. You can also email <a href="mailto:vocabkit@watermelonkode.com" style="text-decoration: underline;">vocabkit@watermelonkode.com</a>.</span></p></noscript>
-        <p class="reassure"><span class="dot-live" aria-hidden="true"></span> Unsubscribe anytime.</p>
+        <p class="reassure"><span class="dot-live" aria-hidden="true"></span> <span>Unsubscribe anytime. <a href="privacy-policy/" style="text-decoration: underline;">Privacy Policy</a></span></p>
       </div>
     </div>
   </section>
